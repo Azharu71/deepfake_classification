@@ -61,7 +61,15 @@ Di akhir epoch, skrip akan menampilkan laporan komprehensif metrik evaluasi sepe
 
 - **Akurasi & Loss Testing**
 - **Classification Report** (Precision, Recall, F1-Score)
+  
+  ![Classification Report](doc/classification_report.png)
+  
 - **Confusion Matrix** (visualisasi _heatmap_ oleh Seaborn)
+  
+  ![Confusion Matrix](doc/confussion_matrix.png)
+
 - Memvisualisasikan perbandingan label prediksi dengan label aktual pada sampel data _testing_.
+
+  ![Result Sample](doc/result_sample.png)
 
 # Documented by gemini
