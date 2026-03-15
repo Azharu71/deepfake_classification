@@ -4,6 +4,8 @@ Proyek ini adalah implementasi model _Deep Learning_ untuk mendeteksi gambar _De
 
 Proyek ini dikembangkan di lingkungan Google Colab (seperti terlihat pada file `.ipynb`) dan dikonversi menjadi file Python standar.
 
+Merupakan proyek dari tugas akhir praktikum Pengolahan sinyal digital berupa responsi.
+
 ## 🚀 Fitur Utama
 
 1. **Otomasi Unduh Dataset**: Skrip secara otomatis mengunduh dataset dari Google Drive dan mengekstraknya menggunakan `gdown`.
@@ -61,11 +63,11 @@ Di akhir epoch, skrip akan menampilkan laporan komprehensif metrik evaluasi sepe
 
 - **Akurasi & Loss Testing**
 - **Classification Report** (Precision, Recall, F1-Score)
-  
+
   ![Classification Report](doc/classification_report.png)
-  
+
 - **Confusion Matrix** (visualisasi _heatmap_ oleh Seaborn)
-  
+
   ![Confusion Matrix](doc/confussion_matrix.png)
 
 - Memvisualisasikan perbandingan label prediksi dengan label aktual pada sampel data _testing_.
