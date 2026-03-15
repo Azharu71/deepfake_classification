@@ -1,0 +1,42 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Mac OS folder attributes
+.DS_Store
+
+# Virtual Environments
+venv/
+env/
+ENV/
+.venv/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Trained Models and Weights
+*.keras
+*.h5
+*.hdf5
+*.ckpt
+*.weight
+*.pb
+saved_model/
+
+# Datasets
+Dataset.zip
+Dataset1/
+data/
+*.csv
+*.json
+*.npy
+*.npz
+
+# Logs and Checkpoints
+logs/
+checkpoints/
+
+# Jupyter notebook specific ignores
+.jupyter/
+.local/
